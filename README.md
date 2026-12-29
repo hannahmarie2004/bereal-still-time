@@ -37,6 +37,12 @@ There are no streaks, countdowns or extra alerts. Late posts are still marked la
 | Does tapping it lead to a post? | Percent of widget taps that end in a post |
 | Does it feel like pressure? | How many people remove the widget |
 
+## Planning the work
+
+The [PRD](PRD.md) lives in Confluence, and its user stories are cards on a Jira board. The [backlog](BACKLOG.md) lists each card and how you'd know it's done.
+
+![Jira board with seven Still Time cards in To Do, In Progress and In Review](images/planning/jira-board.png)
+
 ## What's tested and what isn't
 
 The problem comes from real App Store reviews. **No real users have tried the widget yet.** I ran a simulated focus group with made-up participants to look for weak spots, and it pointed to the post button and the off switch.
@@ -50,6 +56,8 @@ My recommendation is to refine it: fix those two things, then ask at least five 
 | [`Still-Time-Pitch-Deck.pdf`](Still-Time-Pitch-Deck.pdf) | Pitch deck (7 slides) |
 | [`Still-Time-Prototype.pdf`](Still-Time-Prototype.pdf) | All 10 prototype screens |
 | [`Still-Time-Prototype.pptx`](Still-Time-Prototype.pptx) | Clickable version to download |
-| [`images/`](images/) | Each slide and screen as an image |
+| [`PRD.md`](PRD.md) | Product requirements: problem, users, metrics, stories and guardrails |
+| [`BACKLOG.md`](BACKLOG.md) | The seven Jira cards |
+| [`images/`](images/) | Each slide and screen, plus the Jira board, as an image |
 
-Made with AI help, Canva and Figma. This is a student project, not an official BeReal feature.
+Made with Canva, Figma, Jira and Confluence. AI helped with this project and made the Jira cards and Confluence page from my PRD. This is a student project, not an official BeReal feature.
