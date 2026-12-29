@@ -60,4 +60,4 @@ My recommendation is to refine it: fix those two things, then ask at least five 
 | [`BACKLOG.md`](BACKLOG.md) | The seven Jira cards |
 | [`images/`](images/) | Each slide and screen, plus the Jira board, as an image |
 
-Made with Canva, Figma, Jira and Confluence. AI helped with this project and made the Jira cards and Confluence page from my PRD. This is a student project, not an official BeReal feature.
+Made with Canva, Figma, Jira and Confluence.
